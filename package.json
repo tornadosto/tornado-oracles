@@ -10,8 +10,7 @@
     "prettier:check": "prettier --check . --config .prettierrc",
     "prettier:fix": "prettier --write . --config .prettierrc",
     "build:abi": "yarn typechain --target ethers-v5  --out-dir src/contracts ./abis/*.abi.json",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "prepare": "npm run build && npm run build:esm"
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
@@ -28,8 +27,8 @@
   "author": "Theo",
   "license": "MIT",
   "dependencies": {
-    "@tornado/gas-price-oracle": "git+https://github.com/tornadosto/gas-price-oracle.git#dee9038c20d25cd490ba16b658ae65697933b67b",
-    "@tornado/tornado-config": "git+https://github.com/tornadosto/tornado-config.git#f416d3f0c77cdf4a32c59abe54a6ce7bb4af11cd",
+    "@tornado/gas-price-oracle": "git+https://github.com/tornadosto/gas-price-oracle.git#b60003199df1e5a93eb5c01975ce2e8adfc63bdc",
+    "@tornado/tornado-config": "git+https://github.com/tornadosto/tornado-config.git#5f976cf4f6045c407a4d191e6a51905955845e4e",
     "@types/node": "^20.5.1",
     "bignumber.js": "^9.1.1",
     "ethers": "5.7"
