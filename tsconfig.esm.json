@@ -4,6 +4,7 @@
     "declaration": false,
     "target": "es2015",
     "module": "es2015",
-    "outDir": "lib/esm"
+    "outDir": "lib/esm",
+    "skipLibCheck": true
   }
 }
