@@ -79,7 +79,7 @@ type GasLimitConfig = {
 };
 
 export const defaultWithdrawalGasLimit: GasLimitConfig = {
-  [ChainId.MAINNET]: 550000,
+  [ChainId.MAINNET]: 800000,
   [ChainId.GOERLI]: 550000,
   [ChainId.ARBITRUM]: 1900000,
   [ChainId.OPTIMISM]: 440000,

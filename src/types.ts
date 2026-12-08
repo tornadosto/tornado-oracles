@@ -20,6 +20,11 @@ export type LegacyGasPrices = {
 */
 export type TxType = 'user_withdrawal' | 'relayer_withdrawal' | 'relayer_withdrawal_check_v4' | 'other';
 
+export type TornadoFeeOracleV4Options = {
+  minPriority?: number;
+  withdrawalGasLimit?: number;
+};
+
 export interface TransactionData {
   to: string;
   from?: string;
@@ -32,6 +37,8 @@ export interface TransactionData {
   type?: number;
   maxFeePerGas?: BigNumberish;
   maxPriorityFeePerGas?: BigNumberish;
+  estimatedGasLimit?: number;
+  gasPriceOverride?: HexadecimalStringifiedNumber;
 }
 
 export interface ITornadoFeeOracle {
